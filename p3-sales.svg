@@ -1,1 +1,12 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="100%" height="auto" role="img" aria-label="Hospital ER Dashboard">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060B19"/><stop offset="100%" stop-color="#030712"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1D4ED8"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="598" height="158" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+<text x="24" y="38" font-family="Consolas,monospace" font-size="11" fill="#38BDF8">01 · POWER BI</text>
+<text x="24" y="74" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Hospital ER Analysis</text>
+<text x="24" y="104" font-family="Consolas,monospace" font-size="12" fill="#94A3B8">Patient volume · wait times</text>
+<text x="24" y="128" font-family="Consolas,monospace" font-size="12" fill="#10B981">Peak hours · admission KPIs</text>
+</svg>
