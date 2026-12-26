@@ -59,67 +59,61 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 
 ## 03 · Featured Power BI Dashboards (6)
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/arshad6571/Hospital-Emergency-Room-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p1-er.svg" alt="Hospital ER Dashboard" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/arshad6571/Finance-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p2-finance.svg" alt="Finance Analysis" width="100%" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/arshad6571/Company-Sales-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p3-sales.svg" alt="Company Sales Analysis" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/arshad6571/Car-Sales-Project"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p4-car.svg" alt="Car Sales Project" width="100%" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/arshad6571/Call-Center-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p5-callcenter.svg" alt="Call Center Analysis" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/arshad6571/Air-Quality-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p6-air.svg" alt="Air Quality Analysis" width="100%" /></a></td>
-</tr>
-</table>
+<div align="center">
+
+### 1. Hospital Emergency Room Analysis
+<a href="https://github.com/arshad6571/Hospital-Emergency-Room-Analysis">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p1-er.svg" alt="Hospital ER Dashboard" width="95%" />
+</a>
+
+<br/><br/>
+
+### 2. Finance Analysis
+<a href="https://github.com/arshad6571/Finance-Analysis">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p2-finance.svg" alt="Finance Analysis" width="95%" />
+</a>
+
+<br/><br/>
+
+### 3. Company Sales Analysis
+<a href="https://github.com/arshad6571/Company-Sales-Analysis">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p3-sales.svg" alt="Company Sales Analysis" width="95%" />
+</a>
+
+<br/><br/>
+
+### 4. Car Sales Project
+<a href="https://github.com/arshad6571/Car-Sales-Project">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p4-car.svg" alt="Car Sales Project" width="95%" />
+</a>
+
+<br/><br/>
+
+### 5. Call Center Analysis
+<a href="https://github.com/arshad6571/Call-Center-Analysis">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p5-callcenter.svg" alt="Call Center Analysis" width="95%" />
+</a>
+
+<br/><br/>
+
+### 6. Air Quality Analysis
+<a href="https://github.com/arshad6571/Air-Quality-Analysis">
+  <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p6-air.svg" alt="Air Quality Analysis" width="95%" />
+</a>
+
+</div>
 
 <details>
-<summary><b>Hospital Emergency Room Analysis</b> — Power BI</summary>
+<summary><b>View Project Details & Insights</b></summary>
 
-- **Goal:** Monitor patient volume, wait times, admission status, and peak hours across departments.
-- **Insights:** Peak arrival windows, department bottlenecks, demographic breakdown, admission rate KPIs.
-- **Tools:** Power BI · DAX · Power Query · Excel/CSV data cleaning.
-</details>
+- **Hospital ER:** Patient volume (4,820), wait times, admission KPIs.
+- **Finance:** Revenue ($1.24M), fees, tax across segments & states.
+- **Company Sales:** Revenue trends, top products, profit margin.
+- **Car Sales:** YTD (2,340), avg price, dealer regions.
+- **Call Center:** 12,400 calls, resolution time, agent CSAT.
+- **Air Quality:** AQI 62, PM2.5, city-wise pollution trends.
 
-<details>
-<summary><b>Finance Analysis</b> — Power BI</summary>
-
-- **Goal:** Track transaction volume, fees, and tax across customer segments, states, and transaction types.
-- **Insights:** Fee revenue by segment, tax distribution by state, monthly transaction growth.
-- **Tools:** Power BI · DAX · Power Query.
-</details>
-
-<details>
-<summary><b>Company Sales Analysis</b> — Power BI</summary>
-
-- **Goal:** Analyze company sales performance, revenue trends, product performance, and business insights.
-- **Insights:** Top-performing products, revenue trendlines, regional contribution, profit margins.
-- **Tools:** Power BI · DAX · Excel.
-</details>
-
-<details>
-<summary><b>Car Sales Project</b> — Power BI</summary>
-
-- **Goal:** Analyze car sales, YTD performance, average prices, sales trends, and dealer regions.
-- **Insights:** YTD sales vs target, average selling price by model, dealer region leaderboard.
-- **Tools:** Power BI · DAX · Power Query.
-</details>
-
-<details>
-<summary><b>Call Center Analysis</b> — Power BI</summary>
-
-- **Goal:** Analyze call center performance and customer service operations.
-- **Insights:** Call volume by hour, agent performance, resolution time, satisfaction distribution.
-- **Tools:** Power BI · DAX · Excel.
-</details>
-
-<details>
-<summary><b>Air Quality Analysis</b> — Power BI</summary>
-
-- **Goal:** Explore pollution indicators, AQI trends, and city-wise air quality.
-- **Insights:** City-wise AQI ranking, pollutant trend lines, seasonal pattern analysis.
-- **Tools:** Power BI · DAX · Power Query.
+**Tools:** Power BI · DAX · Power Query · SQL · Python
 </details>
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" alt="" width="100%" />
