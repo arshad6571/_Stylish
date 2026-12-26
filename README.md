@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/analysis-banner.svg" width="100%" alt="Arshad Khan live data analysis banner" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Data+first.;Power+BI+%E2%86%92+SQL+%E2%86%92+Python+%E2%86%92+PyTorch;Turning+messy+data+into+live+decisions;Open+to+Data+Analyst+roles" alt="Typing SVG" /></a>
-
 <br/><br/>
 
 <a href="mailto:iamarshadkhan6571@gmail.com"><img src="https://img.shields.io/badge/Gmail-iamarshadkhan6571-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -39,17 +37,6 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/dashboard-preview.svg" width="100%" alt="Analytics dashboard preview" />
 </div>
 
-### 🚀 Right now
-
-- ✅ **Power BI**: 6 interactive dashboards deployed
-- ✅ **Python**: Pandas, NumPy, Matplotlib, Jupyter
-- ✅ **SQL**: Joins, CTEs, Window Functions
-- 🔄 **Deep Learning**: PyTorch framework (in progress)
-- 📚 **Documentation**: Excel, MS Word and Power BI reports
-- 🎯 **Target**: Microsoft PL-300 and a Data Analyst role
-
-<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
-
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-projects.svg" width="100%" alt="Projects" />
 
 <div align="center">
@@ -68,14 +55,6 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 
 </div>
 
-### 🐍 Python & Machine Learning Repositories
-
-| Repository | Description | Tech |
-|---|---|---|
-| [**PyTorch-Framwork**](https://github.com/arshad6571/PyTorch-Framwork) | PyTorch exploration: tensor computation, GPU acceleration, research-to-production prototyping | Python, PyTorch, Jupyter |
-| [**MyCalculator**](https://github.com/arshad6571/MyCalculator) | Clean Python calculator project with a Jupyter Notebook implementation | Python, Jupyter |
-| [**codealpha_tasks-**](https://github.com/arshad6571/codealpha_tasks-) | Data science internship tasks and exploratory notebooks | Python, Jupyter, Pandas |
-
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-skills.svg" width="100%" alt="Skills" />
@@ -93,6 +72,18 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-repos.svg" width="100%" alt="Python and Machine Learning repositories" />
+
+<div align="center">
+
+<a href="https://github.com/arshad6571/PyTorch-Framwork"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/repo-pytorch.svg" width="100%" alt="PyTorch-Framwork" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/MyCalculator"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/repo-calculator.svg" width="100%" alt="MyCalculator" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/codealpha_tasks-"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/repo-codealpha.svg" width="100%" alt="codealpha_tasks-" /></a>
 
 </div>
 
