@@ -12,114 +12,34 @@
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
 
-## 👋 About Me
-
-I am **Arshad Khan**, a **Data Analyst** and **Computer Science student** who turns raw data into clear, actionable insights.
-
-- 📊 I build **interactive Power BI dashboards** with DAX and Power Query
-- 🗄️ I write **SQL** (joins, CTEs, window functions) and **Python** analysis with Pandas and NumPy
-- 🧠 I explore **Machine Learning with PyTorch**, from tensors to prototypes
-- 🏥 My work spans **Healthcare, Finance, Retail, Automotive, Call Center and Air Quality**
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-about.svg" width="100%" alt="About" />
 
 <br/>
 
-## 📊 Impact at a Glance
+I am **Arshad Khan**, a **Data Analyst** and **Computer Science student** who turns raw data into clear, actionable insights. I build **interactive Power BI dashboards**, write **SQL & Python analysis**, and explore **Machine Learning with PyTorch**.
+
+My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Quality**, with clean documentation, live visuals and reproducible notebooks.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Patients_analysed-4%2C820-0EA5E9?style=for-the-badge&labelColor=0d1117" alt="Patients analysed" />
-<img src="https://img.shields.io/badge/Revenue_tracked-USD_1.24M-10B981?style=for-the-badge&labelColor=0d1117" alt="Revenue tracked" />
-<img src="https://img.shields.io/badge/Calls_analysed-12%2C400-A78BFA?style=for-the-badge&labelColor=0d1117" alt="Calls analysed" />
-<img src="https://img.shields.io/badge/Air_quality_AQI-62-F59E0B?style=for-the-badge&labelColor=0d1117" alt="AQI" />
+<img src="https://img.shields.io/badge/Power_BI_Dashboards-6-1D4ED8?style=for-the-badge&labelColor=0d1117&logo=powerbi&logoColor=white" alt="Power BI Dashboards: 6" />
+<img src="https://img.shields.io/badge/Python_Notebooks-3-0284C7?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Python Notebooks" />
+<img src="https://img.shields.io/badge/Domains-6-10B981?style=for-the-badge&labelColor=0d1117&logo=databricks&logoColor=white" alt="Domains" />
+<img src="https://img.shields.io/badge/PyTorch-ML_Framework-38BDF8?style=for-the-badge&labelColor=0d1117&logo=pytorch&logoColor=white" alt="PyTorch" />
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
 
-## 🖥️ Featured Power BI Dashboards
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-dashboard.svg" width="100%" alt="Dashboards" />
 
 <div align="center">
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Hospital-Emergency-Room-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p1-er.svg" width="100%" alt="Hospital ER Dashboard" /></a><br/>
-<b>🏥 Hospital Emergency Room Analysis</b><br/>
-<sub>Patient volume (4,820), wait times, admission KPIs</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Finance-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p2-finance.svg" width="100%" alt="Finance Analysis" /></a><br/>
-<b>💰 Finance Analysis</b><br/>
-<sub>Revenue (USD 1.24M), fees and tax across segments and states</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Company-Sales-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p3-sales.svg" width="100%" alt="Company Sales Analysis" /></a><br/>
-<b>📈 Company Sales Analysis</b><br/>
-<sub>Revenue trends, top products, profit margin</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Car-Sales-Project"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p4-car.svg" width="100%" alt="Car Sales Project" /></a><br/>
-<b>🚗 Car Sales Project</b><br/>
-<sub>YTD sales (2,340), average price, dealer regions</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Call-Center-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p5-callcenter.svg" width="100%" alt="Call Center Analysis" /></a><br/>
-<b>📞 Call Center Analysis</b><br/>
-<sub>12,400 calls, resolution time, agent CSAT</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/arshad6571/Air-Quality-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p6-air.svg" width="100%" alt="Air Quality Analysis" /></a><br/>
-<b>🌫️ Air Quality Analysis</b><br/>
-<sub>AQI 62, PM2.5, city-wise pollution trends</sub>
-</td>
-</tr>
-</table>
-
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/dashboard-preview.svg" width="100%" alt="Analytics dashboard preview" />
 </div>
 
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Data & BI**
-
-<img src="https://img.shields.io/badge/Power_BI-1D4ED8?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
-<img src="https://img.shields.io/badge/DAX-0F172A?style=for-the-badge" alt="DAX" />
-<img src="https://img.shields.io/badge/Power_Query-0F172A?style=for-the-badge" alt="Power Query" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="MS Word" />
-
-<br/>
-
-**Languages & Libraries**
-
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-
-<br/>
-
-**Machine Learning & Tools**
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
-</div>
-
-<br/>
-
-## 🚀 Currently
+### 🚀 Right now
 
 - ✅ **Power BI**: 6 interactive dashboards deployed
 - ✅ **Python**: Pandas, NumPy, Matplotlib, Jupyter
@@ -128,7 +48,27 @@ I am **Arshad Khan**, a **Data Analyst** and **Computer Science student** who tu
 - 📚 **Documentation**: Excel, MS Word and Power BI reports
 - 🎯 **Target**: Microsoft PL-300 and a Data Analyst role
 
-## 🐍 Python & Machine Learning Repositories
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-projects.svg" width="100%" alt="Projects" />
+
+<div align="center">
+
+<a href="https://github.com/arshad6571/Hospital-Emergency-Room-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p1-er.svg" width="100%" alt="Hospital Emergency Room Analysis" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/Finance-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p2-finance.svg" width="100%" alt="Finance Analysis" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/Company-Sales-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p3-sales.svg" width="100%" alt="Company Sales Analysis" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/Car-Sales-Project"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p4-car.svg" width="100%" alt="Car Sales Project" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/Call-Center-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p5-callcenter.svg" width="100%" alt="Call Center Analysis" /></a>
+<br/><br/>
+<a href="https://github.com/arshad6571/Air-Quality-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p6-air.svg" width="100%" alt="Air Quality Analysis" /></a>
+
+</div>
+
+### 🐍 Python & Machine Learning Repositories
 
 | Repository | Description | Tech |
 |---|---|---|
@@ -136,28 +76,42 @@ I am **Arshad Khan**, a **Data Analyst** and **Computer Science student** who tu
 | [**MyCalculator**](https://github.com/arshad6571/MyCalculator) | Clean Python calculator project with a Jupyter Notebook implementation | Python, Jupyter |
 | [**codealpha_tasks-**](https://github.com/arshad6571/codealpha_tasks-) | Data science internship tasks and exploratory notebooks | Python, Jupyter, Pandas |
 
-## 📈 GitHub Stats
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-skills.svg" width="100%" alt="Skills" />
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=arshad6571&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshad6571&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=arshad6571&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arshad6571&theme=tokyonight&hide_border=true&area=true" alt="Activity Graph" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/DAX-0F172A?style=flat-square" alt="DAX" />
+<img src="https://img.shields.io/badge/Power_Query-0F172A?style=flat-square" alt="Power Query" />
+<img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 
 </div>
 
-## 🤝 Let's Connect
+<br/>
 
 <div align="center">
 
-Open to **Data Analyst roles**, **Power BI dashboard builds**, and **Python/SQL analysis**.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=arshad6571&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshad6571&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-contact.svg" width="100%" alt="Contact" />
+
+<div align="center">
+
+### Available for Data Analyst roles, Power BI dashboard builds, and Python/SQL analysis
 
 <br/>
 
@@ -168,8 +122,6 @@ Open to **Data Analyst roles**, **Power BI dashboard builds**, and **Python/SQL 
 
 <img src="https://komarev.com/ghpvc/?username=arshad6571&label=Profile+Views&color=38BDF8&style=flat-square" alt="Profile views" />
 
-<br/><br/>
-
-<sub>⭐ Thanks for visiting · Data first.</sub>
-
 </div>
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
