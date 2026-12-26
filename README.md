@@ -1,5 +1,6 @@
 <div align="center">
 
+<!-- Top Live Data Badges -->
 <img src="https://img.shields.io/badge/Data_Analyst-Power_BI_SQL-0d1117?style=for-the-badge&labelColor=1D4ED8&logo=powerbi&logoColor=white" alt="Data Analyst" />
 <img src="https://img.shields.io/badge/Python-Pandas_PyTorch-0d1117?style=for-the-badge&labelColor=0284C7&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Dashboards-6_Live-0d1117?style=for-the-badge&labelColor=10B981&logo=powerbi&logoColor=white" alt="Dashboards" />
@@ -7,14 +8,17 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/HEAD/banner-data.svg" alt="Arshad Khan Data Analyst banner" width="100%" />
+<!-- LIVE ANIMATED BANNER -->
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/HEAD/banner-data.svg" alt="Arshad Khan Data Analyst Live Banner" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Data+first.;Power+BI+%E2%86%92+SQL+%E2%86%92+Python+%E2%86%92+PyTorch;Turning+messy+data+into+live+decisions;Open+to+data+analyst+roles" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Data+first.;Power+BI+%E2%86%92+SQL+%E2%86%92+Python+%E2%86%92+PyTorch;Turning+messy+data+into+live+decisions;Open+to+Data+Analyst+roles" alt="Typing SVG" /></a>
 
 <br/>
 
-<a href="https://github.com/arshad6571"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:arshad@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<!-- SOCIAL LINKS: Gmail & LinkedIn -->
+<a href="mailto:iamarshadkhan6571@gmail.com"><img src="https://img.shields.io/badge/Gmail-iamarshadkhan6571-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/arshad-khan"><img src="https://img.shields.io/badge/LinkedIn-Arshad_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/arshad6571"><img src="https://img.shields.io/badge/GitHub-arshad6571-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -175,7 +179,7 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 
 ### Available for Data Analyst roles, Power BI dashboard builds, and Python/SQL analysis
 
-<a href="mailto:arshad@example.com"><img src="https://img.shields.io/badge/Message_me-38BDF8?style=for-the-badge&logo=gmail&logoColor=030712" alt="Message me" /></a>
+<a href="mailto:iamarshadkhan6571@gmail.com"><img src="https://img.shields.io/badge/Message_me-38BDF8?style=for-the-badge&logo=gmail&logoColor=030712" alt="Message me" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=arshad6571&label=Profile+Views&color=38BDF8&style=flat-square" alt="Profile views" />
 
