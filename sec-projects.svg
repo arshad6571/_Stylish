@@ -5,8 +5,8 @@
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
     <style>
+      .prompt { font-family: Consolas, monospace; font-size: 14px; font-weight: 800; fill: #0284C7; }
       .cmd { font-family: Consolas, monospace; font-size: 14px; font-weight: 700; fill: #0F172A; }
-      .prompt { font-family: Consolas, monospace; font-size: 13px; fill: #0284C7; font-weight: 800; }
       @media (prefers-color-scheme: dark) {
         .cmd { fill: #F8FAFC; }
         .prompt { fill: #38BDF8; }
