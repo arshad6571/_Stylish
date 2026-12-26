@@ -1,1 +1,143 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="auto" role="img" aria-label="Arshad Khan Data Analyst Banner">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#030712"/>
+    <stop offset="55%" stop-color="#071126"/>
+    <stop offset="100%" stop-color="#020617"/>
+  </linearGradient>
+
+  <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.85"/>
+    <stop offset="45%" stop-color="#1E3A8A" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#0284C7" stop-opacity="0.80"/>
+    <stop offset="50%" stop-color="#0369A1" stop-opacity="0.30"/>
+    <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow4" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#10B981" stop-opacity="0.60"/>
+    <stop offset="55%" stop-color="#059669" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="nameG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="55%" stop-color="#93C5FD"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
+  </linearGradient>
+  <linearGradient id="borderG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#1D4ED8"/>
+    <stop offset="50%" stop-color="#0284C7"/>
+    <stop offset="100%" stop-color="#10B981"/>
+  </linearGradient>
+  <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#060B19" stop-opacity="0.90"/>
+    <stop offset="100%" stop-color="#030712" stop-opacity="0.96"/>
+  </linearGradient>
+  <linearGradient id="barBlue" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#1D4ED8"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
+  </linearGradient>
+  <linearGradient id="barCyan" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#0284C7"/>
+    <stop offset="100%" stop-color="#7DD3FC"/>
+  </linearGradient>
+  <linearGradient id="barTeal" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#059669"/>
+    <stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+</defs>
+
+<rect width="1200" height="440" rx="18" fill="url(#bg)"/>
+
+<!-- Multi-color Dark Blue Glows -->
+<ellipse cx="780" cy="230" rx="330" ry="220" fill="url(#glow1)"/>
+<ellipse cx="960" cy="280" rx="340" ry="230" fill="url(#glow2)"/>
+<ellipse cx="820" cy="130" rx="290" ry="190" fill="url(#glow3)"/>
+<ellipse cx="180" cy="380" rx="280" ry="180" fill="url(#glow4)"/>
+
+<!-- Grid -->
+<g opacity="0.12" stroke="#38BDF8" stroke-width="0.7">
+  <path d="M0 40H1200 M0 80H1200 M0 120H1200 M0 160H1200 M0 200H1200 M0 240H1200 M0 280H1200 M0 320H1200 M0 360H1200 M0 400H1200"/>
+  <path d="M40 0V440 M80 0V440 M120 0V440 M160 0V440 M200 0V440 M240 0V440 M280 0V440 M320 0V440 M360 0V440 M400 0V440 M440 0V440 M480 0V440 M520 0V440 M560 0V440 M600 0V440 M640 0V440 M680 0V440 M720 0V440 M760 0V440 M800 0V440 M840 0V440 M880 0V440 M920 0V440 M960 0V440 M1000 0V440 M1040 0V440 M1080 0V440 M1120 0V440 M1160 0V440"/>
+</g>
+
+<!-- Left Text -->
+<text x="60" y="160" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="url(#nameG)" letter-spacing="-1">Arshad Khan</text>
+<text x="62" y="212" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#60A5FA">Data Analyst</text>
+<text x="62" y="250" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#94A3B8">Turning messy data into clear decisions and live dashboards.</text>
+
+<!-- Pills -->
+<g font-family="Consolas,monospace" font-size="15" fill="#E2E8F0">
+  <rect x="62" y="282" width="115" height="34" rx="17" fill="#0B132B" stroke="#1D4ED8" stroke-width="1.5"/>
+  <circle cx="84" cy="299" r="4.5" fill="#34D399"/>
+  <text x="98" y="304">Power BI ✓</text>
+
+  <rect x="189" y="282" width="115" height="34" rx="17" fill="#0B132B" stroke="#0284C7" stroke-width="1.5"/>
+  <circle cx="211" cy="299" r="4.5" fill="#34D399"/>
+  <text x="225" y="304">Python ✓</text>
+
+  <rect x="316" y="282" width="115" height="34" rx="17" fill="#0B132B" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="338" cy="299" r="4.5" fill="#FBBF24"/>
+  <text x="352" y="304">SQL</text>
+
+  <rect x="443" y="282" width="115" height="34" rx="17" fill="#0B132B" stroke="#10B981" stroke-width="1.5"/>
+  <circle cx="465" cy="299" r="4.5" fill="#FBBF24"/>
+  <text x="479" y="304">PyTorch</text>
+</g>
+<text x="62" y="348" font-family="Consolas,monospace" font-size="13" fill="#64748B">green = solid  ·  amber = learning now</text>
+
+<!-- Console -->
+<rect x="50" y="372" width="520" height="46" rx="10" fill="url(#panelBg)" stroke="url(#borderG)" stroke-width="1.5"/>
+<text x="66" y="400" font-family="Consolas,monospace" font-size="15" fill="#38BDF8">$</text>
+<text x="84" y="400" font-family="Consolas,monospace" font-size="15" fill="#F8FAFC">whoami</text>
+<text x="150" y="400" font-family="Consolas,monospace" font-size="15" fill="#94A3B8">arshad · data analyst · power bi · python</text>
+<rect x="490" y="387" width="9" height="16" fill="#38BDF8"/>
+
+<!-- Right Panel -->
+<g transform="translate(720, 115)">
+  <rect x="0" y="0" width="420" height="250" rx="14" fill="url(#panelBg)" stroke="url(#borderG)" stroke-width="1.5"/>
+  <circle cx="18" cy="18" r="4" fill="#EF4444"/>
+  <circle cx="32" cy="18" r="4" fill="#F59E0B"/>
+  <circle cx="46" cy="18" r="4" fill="#10B981"/>
+  <text x="210" y="22" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#94A3B8">ANALYTICS ENGINE · LIVE</text>
+  <line x1="0" y1="34" x2="420" y2="34" stroke="#1E293B"/>
+
+  <text x="20" y="60" font-family="Consolas,monospace" font-size="10" fill="#94A3B8">TOTAL REVENUE</text>
+  <text x="20" y="86" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" fill="#38BDF8">$1.24M</text>
+  <text x="20" y="104" font-family="Consolas,monospace" font-size="10" fill="#34D399">▲ +12.4%</text>
+
+  <text x="160" y="60" font-family="Consolas,monospace" font-size="10" fill="#94A3B8">PATIENTS</text>
+  <text x="160" y="86" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" fill="#60A5FA">4,820</text>
+  <text x="160" y="104" font-family="Consolas,monospace" font-size="10" fill="#34D399">▲ +8.2%</text>
+
+  <text x="280" y="60" font-family="Consolas,monospace" font-size="10" fill="#94A3B8">ACCURACY</text>
+  <text x="280" y="86" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" fill="#10B981">98.4%</text>
+  <text x="280" y="104" font-family="Consolas,monospace" font-size="10" fill="#FBBF24">● LIVE</text>
+
+  <line x1="20" y1="230" x2="400" y2="230" stroke="#1E293B"/>
+  <rect x="34" y="180" width="26" height="50" rx="5" fill="url(#barBlue)"/>
+  <rect x="76" y="160" width="26" height="70" rx="5" fill="url(#barCyan)"/>
+  <rect x="118" y="142" width="26" height="88" rx="5" fill="url(#barBlue)"/>
+  <rect x="160" y="170" width="26" height="60" rx="5" fill="url(#barCyan)"/>
+  <rect x="202" y="130" width="26" height="100" rx="5" fill="url(#barBlue)"/>
+  <rect x="244" y="155" width="26" height="75" rx="5" fill="url(#barTeal)"/>
+  <rect x="286" y="118" width="26" height="112" rx="5" fill="url(#barBlue)"/>
+  <rect x="328" y="140" width="26" height="90" rx="5" fill="url(#barCyan)"/>
+  <rect x="370" y="108" width="26" height="122" rx="5" fill="url(#barTeal)"/>
+
+  <polyline points="47,180 89,160 131,142 173,170 215,130 257,155 299,118 341,140 383,108" fill="none" stroke="#7DD3FC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="383" cy="108" r="5" fill="#38BDF8"/>
+  <circle cx="383" cy="108" r="9" fill="none" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="2"/>
+</g>
+
+<rect x="1" y="1" width="1198" height="438" rx="18" fill="none" stroke="url(#borderG)" stroke-width="2"/>
+</svg>
