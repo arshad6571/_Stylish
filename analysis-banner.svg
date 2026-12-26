@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050914"/><stop offset="1" stop-color="#0b1a3a"/></linearGradient>
+<radialGradient id="glow" cx="0.75" cy="0.4" r="0.6"><stop offset="0" stop-color="#1d4ed8" stop-opacity="0.35"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/></radialGradient><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050914"/><stop offset="1" stop-color="#0b1a3a"/></linearGradient>
+<radialGradient id="glow" cx="0.75" cy="0.4" r="0.6"><stop offset="0" stop-color="#1d4ed8" stop-opacity="0.35"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/></radialGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0f2fe"/><stop offset="0.5" stop-color="#38bdf8"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/></pattern>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="tc"><rect x="60" y="222" width="0" height="34"><animate attributeName="width" values="0;560;560" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 6s ease-in-out infinite}
+.line{stroke-dasharray:100;animation:draw 6s ease-in-out infinite}
+.kpi{animation:fade 6s ease-in-out infinite}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleY(0)}35%,80%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes draw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+@keyframes fade{0%,100%{opacity:0.4}40%,80%{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.2}}
+</style>
+
+<!-- Background -->
+<rect width="1200" height="400" fill="url(#bg)"/>
+<rect width="1200" height="400" fill="url(#grid)"/>
+<rect width="1200" height="400" fill="url(#glow)"/>
+
+<!-- Floating particles -->
+<g fill="#38bdf8">
+<circle cx="40" r="2" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="120" r="1.5" opacity="0.5"><animate attributeName="cy" values="420;-20" dur="12s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="210" r="2.5" opacity="0.4"><animate attributeName="cy" values="420;-20" dur="10s" begin="-5s" repeatCount="indefinite"/></circle>
+<circle cx="300" r="1.5" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="8s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="390" r="2" opacity="0.5"><animate attributeName="cy" values="420;-20" dur="11s" begin="-7s" repeatCount="indefinite"/></circle>
+<circle cx="470" r="1.5" opacity="0.4"><animate attributeName="cy" values="420;-20" dur="13s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="520" r="2" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="9s" begin="-4s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Left: identity -->
+<text x="60" y="110" font-family="Consolas,Menlo,monospace" font-size="18" fill="#10b981">// whoami</text>
+<text x="60" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="url(#tg)">ARSHAD KHAN</text>
+<text x="60" y="246" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#cbd5e1" clip-path="url(#tc)">Data Analyst &#183; Power BI &#183; SQL &#183; Python</text>
+<text x="60" y="284" font-family="Consolas,Menlo,monospace" font-size="17" fill="#10b981">Turning messy data into live decisions</text>
+<circle cx="64" cy="326" r="6" fill="#10b981" class="pulse"/>
+<text x="80" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#e2e8f0">Open to Data Analyst roles</text>
+
+<!-- Right: live dashboard panel -->
+<rect x="560" y="40" width="600" height="320" rx="18" fill="#0f172a" fill-opacity="0.75" stroke="#1e293b"/>
+<circle cx="588" cy="66" r="5" fill="#10b981" class="pulse"/>
+<text x="602" y="71" font-family="Consolas,Menlo,monospace" font-size="14" fill="#94a3b8">LIVE &#183; Analytics Overview</text>
+<text x="1130" y="71" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#38bdf8">Power BI</text>
+<line x1="585" y1="86" x2="1135" y2="86" stroke="#1e293b"/>
+
+<!-- Chart grid lines -->
+<g stroke="#1e293b" stroke-dasharray="3 4" opacity="0.8">
+<line x1="585" y1="130" x2="1135" y2="130"/>
+<line x1="585" y1="170" x2="1135" y2="170"/>
+<line x1="585" y1="210" x2="1135" y2="210"/>
+</g>
+
+<!-- Bar chart: monthly sales -->
+<text x="590" y="120" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Monthly sales</text>
+<rect class="bar" x="590" y="195" width="24" height="55" rx="4" fill="url(#bar)" style="animation-delay:0s"/>
+<rect class="bar" x="624" y="160" width="24" height="90" rx="4" fill="url(#bar)" style="animation-delay:0.15s"/>
+<rect class="bar" x="658" y="185" width="24" height="65" rx="4" fill="url(#bar)" style="animation-delay:0.3s"/>
+<rect class="bar" x="692" y="135" width="24" height="115" rx="4" fill="url(#bar)" style="animation-delay:0.45s"/>
+<rect class="bar" x="726" y="170" width="24" height="80" rx="4" fill="url(#bar)" style="animation-delay:0.6s"/>
+<rect class="bar" x="760" y="125" width="24" height="125" rx="4" fill="url(#bar)" style="animation-delay:0.75s"/>
+<rect class="bar" x="794" y="150" width="24" height="100" rx="4" fill="url(#bar)" style="animation-delay:0.9s"/>
+<line x1="585" y1="250" x2="830" y2="250" stroke="#334155"/>
+
+<!-- Line chart: trend -->
+<text x="870" y="120" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Trend</text>
+<line x1="870" y1="250" x2="1110" y2="250" stroke="#334155"/>
+<path class="line" pathLength="100" d="M870,220 L900,200 L930,210 L960,170 L990,180 L1020,145 L1050,155 L1080,130 L1110,135" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow2)"/>
+<circle r="5" fill="#10b981" filter="url(#glow2)">
+<animateMotion dur="6s" repeatCount="indefinite" path="M870,220 L900,200 L930,210 L960,170 L990,180 L1020,145 L1050,155 L1080,130 L1110,135"/>
+</circle>
+
+<!-- KPI cards -->
+<g class="kpi" style="animation-delay:0s">
+<rect x="585" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="597" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">4,820</text>
+<text x="597" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Patients</text>
+</g>
+<g class="kpi" style="animation-delay:0.2s">
+<rect x="722" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="734" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">USD 1.24M</text>
+<text x="734" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Revenue</text>
+</g>
+<g class="kpi" style="animation-delay:0.4s">
+<rect x="859" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="871" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">12,400</text>
+<text x="871" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Calls</text>
+</g>
+<g class="kpi" style="animation-delay:0.6s">
+<rect x="996" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="1008" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AQI 62</text>
+<text x="1008" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Air quality</text>
+</g>
+
+<!-- Scanner line sweeping across the panel -->
+<rect x="560" y="40" width="4" height="320" fill="url(#sc)" opacity="0.6">
+<animate attributeName="x" values="560;1152;560" dur="6s" repeatCount="indefinite"/>
+</rect>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZGFmNjRkYS0xOTE2LTQ2NGEtODQ3Zi1lNTE1ODM2NTE2YTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDZWtYXtJWHdajoPG4J54iEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0Mzg1MjI4Zi0zNzAwLTQwZjMtODJiNC0wOGI3MjlkYWVmYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoT96HJVfceQLOJOqqDSsehwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTKxpQZz0a6kzsDXgT0mNNwpZJVgFYFTZnUUiMi+eBWukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFopqu/gQpe7nWLPW5HspycAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILCrbhvZbq1hQDq0tSLdx+DcLVM3x/zuS7zyglAD+q1MZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSCyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVkYWY2NGRhLTE5MTYtNDY0YS04NDdmLWU1MTU4MzY1MTZhMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFkOTE4YTgzLWY1MDEtNDYyYi1iZjQ3LTQwNDg0NmI4NDFiMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBMrGlBnPRrqTOwNeBPSY03ClklWAVgVNmdRSIyL54Fa6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggGFk2zFgQmjSXC7YL/PYtf9KCXjMGwEXReHoh+ll4gFeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg11RRUaoEFnzwVpdKQf9nmQfsll1e315CfydQkfYZFtx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQObpVaZFWmsqkU50WCk0sKuIcBjX7HQa9ESFMn2EZdU0JI86dXWjjepVXSKDOcsyPSxgM0LUOgNNS3CraJWK9WA=</c2pa:manifest></metadata></svg>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0f2fe"/><stop offset="0.5" stop-color="#38bdf8"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/></pattern>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="tc"><rect x="60" y="222" width="0" height="34"><animate attributeName="width" values="0;560;560" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 6s ease-in-out infinite}
+.line{stroke-dasharray:100;animation:draw 6s ease-in-out infinite}
+.kpi{animation:fade 6s ease-in-out infinite}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleY(0)}35%,80%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes draw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+@keyframes fade{0%,100%{opacity:0.4}40%,80%{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.2}}
+</style>
+
+<!-- Background -->
+<rect width="1200" height="400" fill="url(#bg)"/>
+<rect width="1200" height="400" fill="url(#grid)"/>
+<rect width="1200" height="400" fill="url(#glow)"/>
+
+<!-- Floating particles -->
+<g fill="#38bdf8">
+<circle cx="40" r="2" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="120" r="1.5" opacity="0.5"><animate attributeName="cy" values="420;-20" dur="12s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="210" r="2.5" opacity="0.4"><animate attributeName="cy" values="420;-20" dur="10s" begin="-5s" repeatCount="indefinite"/></circle>
+<circle cx="300" r="1.5" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="8s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="390" r="2" opacity="0.5"><animate attributeName="cy" values="420;-20" dur="11s" begin="-7s" repeatCount="indefinite"/></circle>
+<circle cx="470" r="1.5" opacity="0.4"><animate attributeName="cy" values="420;-20" dur="13s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="520" r="2" opacity="0.6"><animate attributeName="cy" values="420;-20" dur="9s" begin="-4s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Left: identity -->
+<text x="60" y="110" font-family="Consolas,Menlo,monospace" font-size="18" fill="#10b981">// whoami</text>
+<text x="60" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="url(#tg)">ARSHAD KHAN</text>
+<text x="60" y="246" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#cbd5e1" clip-path="url(#tc)">Data Analyst &#183; Power BI &#183; SQL &#183; Python</text>
+<text x="60" y="284" font-family="Consolas,Menlo,monospace" font-size="17" fill="#10b981">Turning messy data into live decisions</text>
+<circle cx="64" cy="326" r="6" fill="#10b981" class="pulse"/>
+<text x="80" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#e2e8f0">Open to Data Analyst roles</text>
+
+<!-- Right: live dashboard panel -->
+<rect x="560" y="40" width="600" height="320" rx="18" fill="#0f172a" fill-opacity="0.75" stroke="#1e293b"/>
+<circle cx="588" cy="66" r="5" fill="#10b981" class="pulse"/>
+<text x="602" y="71" font-family="Consolas,Menlo,monospace" font-size="14" fill="#94a3b8">LIVE &#183; Analytics Overview</text>
+<text x="1130" y="71" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#38bdf8">Power BI</text>
+<line x1="585" y1="86" x2="1135" y2="86" stroke="#1e293b"/>
+
+<!-- Chart grid lines -->
+<g stroke="#1e293b" stroke-dasharray="3 4" opacity="0.8">
+<line x1="585" y1="130" x2="1135" y2="130"/>
+<line x1="585" y1="170" x2="1135" y2="170"/>
+<line x1="585" y1="210" x2="1135" y2="210"/>
+</g>
+
+<!-- Bar chart: monthly sales -->
+<text x="590" y="120" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Monthly sales</text>
+<rect class="bar" x="590" y="195" width="24" height="55" rx="4" fill="url(#bar)" style="animation-delay:0s"/>
+<rect class="bar" x="624" y="160" width="24" height="90" rx="4" fill="url(#bar)" style="animation-delay:0.15s"/>
+<rect class="bar" x="658" y="185" width="24" height="65" rx="4" fill="url(#bar)" style="animation-delay:0.3s"/>
+<rect class="bar" x="692" y="135" width="24" height="115" rx="4" fill="url(#bar)" style="animation-delay:0.45s"/>
+<rect class="bar" x="726" y="170" width="24" height="80" rx="4" fill="url(#bar)" style="animation-delay:0.6s"/>
+<rect class="bar" x="760" y="125" width="24" height="125" rx="4" fill="url(#bar)" style="animation-delay:0.75s"/>
+<rect class="bar" x="794" y="150" width="24" height="100" rx="4" fill="url(#bar)" style="animation-delay:0.9s"/>
+<line x1="585" y1="250" x2="830" y2="250" stroke="#334155"/>
+
+<!-- Line chart: trend -->
+<text x="870" y="120" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Trend</text>
+<line x1="870" y1="250" x2="1110" y2="250" stroke="#334155"/>
+<path class="line" pathLength="100" d="M870,220 L900,200 L930,210 L960,170 L990,180 L1020,145 L1050,155 L1080,130 L1110,135" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow2)"/>
+<circle r="5" fill="#10b981" filter="url(#glow2)">
+<animateMotion dur="6s" repeatCount="indefinite" path="M870,220 L900,200 L930,210 L960,170 L990,180 L1020,145 L1050,155 L1080,130 L1110,135"/>
+</circle>
+
+<!-- KPI cards -->
+<g class="kpi" style="animation-delay:0s">
+<rect x="585" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="597" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">4,820</text>
+<text x="597" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Patients</text>
+</g>
+<g class="kpi" style="animation-delay:0.2s">
+<rect x="722" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="734" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">USD 1.24M</text>
+<text x="734" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Revenue</text>
+</g>
+<g class="kpi" style="animation-delay:0.4s">
+<rect x="859" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="871" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">12,400</text>
+<text x="871" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Calls</text>
+</g>
+<g class="kpi" style="animation-delay:0.6s">
+<rect x="996" y="272" width="127" height="62" rx="10" fill="#111c33" stroke="#1e3a8a"/>
+<text x="1008" y="299" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AQI 62</text>
+<text x="1008" y="320" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Air quality</text>
+</g>
+
+<!-- Scanner line sweeping across the panel -->
+<rect x="560" y="40" width="4" height="320" fill="url(#sc)" opacity="0.6">
+<animate attributeName="x" values="560;1152;560" dur="6s" repeatCount="indefinite"/>
+</rect>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZGFmNjRkYS0xOTE2LTQ2NGEtODQ3Zi1lNTE1ODM2NTE2YTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDZWtYXtJWHdajoPG4J54iEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0Mzg1MjI4Zi0zNzAwLTQwZjMtODJiNC0wOGI3MjlkYWVmYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoT96HJVfceQLOJOqqDSsehwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTKxpQZz0a6kzsDXgT0mNNwpZJVgFYFTZnUUiMi+eBWukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFopqu/gQpe7nWLPW5HspycAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILCrbhvZbq1hQDq0tSLdx+DcLVM3x/zuS7zyglAD+q1MZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSCyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVkYWY2NGRhLTE5MTYtNDY0YS04NDdmLWU1MTU4MzY1MTZhMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFkOTE4YTgzLWY1MDEtNDYyYi1iZjQ3LTQwNDg0NmI4NDFiMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBMrGlBnPRrqTOwNeBPSY03ClklWAVgVNmdRSIyL54Fa6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggGFk2zFgQmjSXC7YL/PYtf9KCXjMGwEXReHoh+ll4gFeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg11RRUaoEFnzwVpdKQf9nmQfsll1e315CfydQkfYZFtx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQObpVaZFWmsqkU50WCk0sKuIcBjX7HQa9ESFMn2EZdU0JI86dXWjjepVXSKDOcsyPSxgM0LUOgNNS3CraJWK9WA=</c2pa:manifest></metadata></svg>
