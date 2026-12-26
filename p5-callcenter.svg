@@ -1,28 +1,24 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="100%" height="auto" role="img" aria-label="Call Center Analysis">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="100%" height="auto" role="img" aria-label="Call Center Analysis">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060B19"/><stop offset="100%" stop-color="#030712"/></linearGradient>
   <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#8B5CF6"/></linearGradient>
   <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient>
+  <style>.dot{animation:p 1.6s infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.2}}</style>
 </defs>
-<rect x="1" y="1" width="598" height="188" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
-<text x="22" y="32" font-family="Consolas,monospace" font-size="11" fill="#34D399">05 · CALL CENTER</text>
-<text x="22" y="64" font-family="'Segoe UI',Arial,sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Call Center Ops</text>
-<text x="22" y="86" font-family="Consolas,monospace" font-size="11" fill="#94A3B8">Volume · agents · CSAT</text>
-
-<text x="22" y="128" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="800" fill="#34D399">12,400</text>
-<text x="22" y="146" font-family="Consolas,monospace" font-size="10" fill="#34D399">▲ 3.8% calls</text>
-<text x="125" y="128" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">4.1m</text>
-<text x="125" y="146" font-family="Consolas,monospace" font-size="10" fill="#94A3B8">resolution</text>
-
-<g fill="url(#bar)">
-  <rect x="370" y="140" width="18" height="28" rx="3"/>
-  <rect x="396" y="122" width="18" height="46" rx="3"/>
-  <rect x="422" y="108" width="18" height="60" rx="3"/>
-  <rect x="448" y="118" width="18" height="50" rx="3"/>
-  <rect x="474" y="92" width="18" height="76" rx="3"/>
-  <rect x="500" y="86" width="18" height="82" rx="3"/>
-  <rect x="526" y="102" width="18" height="66" rx="3"/>
-</g>
-<line x1="360" y1="168" x2="560" y2="168" stroke="#1E293B"/>
+<rect x="2" y="2" width="796" height="216" rx="16" fill="url(#bg)" stroke="url(#bd)" stroke-width="2.5"/>
+<rect x="24" y="24" width="120" height="172" rx="12" fill="#0F172A" stroke="#10B981"/>
+<path d="M 64 120 a 20 20 0 0 1 40 0" fill="none" stroke="#34D399" stroke-width="4"/>
+<rect x="58" y="118" width="10" height="22" rx="3" fill="#34D399"/>
+<rect x="100" y="118" width="10" height="22" rx="3" fill="#34D399"/>
+<text x="84" y="175" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#94A3B8">LIVE CALLS</text>
+<text x="170" y="46" font-family="Consolas,monospace" font-size="13" fill="#34D399">05 · CALL CENTER · POWER BI</text>
+<text x="170" y="86" font-family="'Segoe UI',Arial,sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">Call Center Ops</text>
+<text x="170" y="118" font-family="Consolas,monospace" font-size="14" fill="#94A3B8">Volume · agents · CSAT · resolution</text>
+<text x="170" y="166" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="800" fill="#34D399">12,400</text>
+<text x="290" y="166" font-family="Consolas,monospace" font-size="13" fill="#34D399">▲ 3.8%</text>
+<text x="390" y="166" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="700" fill="#F8FAFC">4.1m</text>
+<text x="390" y="186" font-family="Consolas,monospace" font-size="11" fill="#94A3B8">resolution</text>
+<g fill="url(#bar)"><rect x="600" y="154" width="20" height="38" rx="3"/><rect x="630" y="138" width="20" height="54" rx="3"/><rect x="660" y="126" width="20" height="66" rx="3"/><rect x="690" y="134" width="20" height="58" rx="3"/><rect x="720" y="112" width="20" height="80" rx="3"/></g>
+<circle cx="752" cy="40" r="5" fill="#10B981" class="dot"/>
+<text x="762" y="44" font-family="Consolas,monospace" font-size="10" fill="#34D399">LIVE</text>
 </svg>
