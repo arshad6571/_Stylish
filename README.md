@@ -1,5 +1,12 @@
 <div align="center">
 
+<img src="https://img.shields.io/badge/Data_Analyst-Power_BI_SQL-0d1117?style=for-the-badge&labelColor=1D4ED8&logo=powerbi&logoColor=white" alt="Data Analyst" />
+<img src="https://img.shields.io/badge/Python-Pandas_PyTorch-0d1117?style=for-the-badge&labelColor=0284C7&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Dashboards-6_Live-0d1117?style=for-the-badge&labelColor=10B981&logo=powerbi&logoColor=white" alt="Dashboards" />
+<img src="https://img.shields.io/badge/Open_To_Work-Yes-0d1117?style=for-the-badge&labelColor=38BDF8&logo=checkmarx&logoColor=white" alt="Open To Work" />
+
+<br/><br/>
+
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/analysis-banner.svg" width="100%" alt="Arshad Khan live data analysis banner" />
 
 <br/><br/>
@@ -37,6 +44,17 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/dashboard-preview.svg" width="100%" alt="Analytics dashboard preview" />
 </div>
 
+### 🚀 Right now
+
+- ✅ **Power BI**: 6 interactive dashboards deployed
+- ✅ **Python**: Pandas, NumPy, Matplotlib, Jupyter
+- ✅ **SQL**: Joins, CTEs, Window Functions
+- 🔄 **Deep Learning**: PyTorch framework (in progress)
+- 📚 **Documentation**: Excel, MS Word and Power BI reports
+- 🎯 **Target**: Microsoft PL-300 and a Data Analyst role
+
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
+
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-projects.svg" width="100%" alt="Projects" />
 
 <div align="center">
@@ -54,6 +72,21 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 <a href="https://github.com/arshad6571/Air-Quality-Analysis"><img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/p6-air.svg" width="100%" alt="Air Quality Analysis" /></a>
 
 </div>
+
+<br/>
+
+<details>
+<summary><b>View Project Details & Insights</b></summary>
+
+- **Hospital ER:** Patient volume (4,820), wait times, admission KPIs.
+- **Finance:** Revenue ($1.24M), fees, tax across segments & states.
+- **Company Sales:** Revenue trends, top products, profit margin.
+- **Car Sales:** YTD (2,340), avg price, dealer regions.
+- **Call Center:** 12,400 calls, resolution time, agent CSAT.
+- **Air Quality:** AQI 62, PM2.5, city-wise pollution trends.
+
+**Tools:** Power BI · DAX · Power Query · SQL · Python
+</details>
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
 
