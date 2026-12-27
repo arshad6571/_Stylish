@@ -7,13 +7,14 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/analysis-banner.svg" width="100%" alt="Arshad Khan live data analysis banner" />
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/signal-hero.svg" width="100%" alt="Arshad Khan signal terminal" />
 
 <br/><br/>
 
 <a href="mailto:iamarshadkhan6571@gmail.com"><img src="https://img.shields.io/badge/Gmail-iamarshadkhan6571-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/arshad-khan"><img src="https://img.shields.io/badge/LinkedIn-Arshad_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/arshadkhan6571/"><img src="https://img.shields.io/badge/LinkedIn-Arshad_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/arshad6571"><img src="https://img.shields.io/badge/GitHub-arshad6571-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://arshad-portfolio-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -37,6 +38,10 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 </div>
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/divider.svg" width="100%" alt="" />
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/orbit.svg" width="100%" alt="Arshad Khan skill orbit" />
+</div>
 
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/sec-dashboard.svg" width="100%" alt="Dashboards" />
 
@@ -140,7 +145,8 @@ My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Qu
 <br/>
 
 <a href="mailto:iamarshadkhan6571@gmail.com"><img src="https://img.shields.io/badge/Message_me-38BDF8?style=for-the-badge&logo=gmail&logoColor=030712" alt="Message me" /></a>
-<a href="https://www.linkedin.com/in/arshad-khan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/arshadkhan6571/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://arshad-portfolio-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
