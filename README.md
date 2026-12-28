@@ -7,6 +7,12 @@
 
 <br/><br/>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/avatar.svg" width="260" alt="Arshad Khan, Data Analyst" />
+</div>
+
+<br/>
+
 <img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/signal-hero.svg" width="100%" alt="Arshad Khan signal terminal" />
 
 <br/><br/>
