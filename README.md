@@ -11,7 +11,8 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/transfer-hero.svg" width="100%" alt="Arshad Khan live data transfer" />
+<img src="https://raw.githubusercontent.com/arshad6571/arshad6571/main/transfer-hero.svg" width="100%" alt="Arshad Khan cleaning data and building live dashboards" />
+
 
 <br/><br/>
 
