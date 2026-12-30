@@ -42,7 +42,7 @@
 <text x="60" y="56" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#10B981">// vortex.init()</text>
 <text x="60" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="url(#vx_metal)">ARSHAD KHAN</text>
 <g clip-path="url(#vx_name)"><rect x="-260" y="70" width="240" height="110" fill="url(#vx_shine)"><animate attributeName="x" values="-260;700" dur="4s" repeatCount="indefinite"/></rect></g>
-<text x="62" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#DBEAFE">Data Analyst · Computer Science Student</text>
+<text x="62" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#DBEAFE">Data Analyst · Computer Science Graduate</text>
 <text x="62" y="228" font-family="Consolas,'Courier New',monospace" font-size="15" fill="#94A3B8">raw data in. insight out.</text>
 <circle cx="66" cy="262" r="5" fill="#34D399" class="vx-pl"/>
 <text x="80" y="267" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#E2E8F0">LIVE · 6 dashboards · 4 repos</text>
