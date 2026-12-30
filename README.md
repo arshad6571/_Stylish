@@ -29,7 +29,7 @@
 
 <br/>
 
-I am **Arshad Khan**, a **Data Analyst** and **Computer Science student** who turns raw data into clear, actionable insights. I build **interactive Power BI dashboards**, write **SQL & Python analysis**, and explore **Machine Learning with PyTorch**.
+I am **Arshad Khan**, a **Data Analyst** and ** Computer Science Graduate** who turns raw data into clear, actionable insights. I build **interactive Power BI dashboards**, write **SQL & Python analysis**, and explore **Machine Learning with PyTorch**.
 
 My work spans **Healthcare, Finance, Retail, Automotive, Call Center, and Air Quality**, with clean documentation, live visuals and reproducible notebooks.
 
